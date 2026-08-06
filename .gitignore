@@ -1,0 +1,10 @@
+# 构建产物
+build/
+dist/
+
+# 本地工具与调试
+adtools/
+.reasonix/
+
+# 聊天记录
+rangefinder - 新的会话.md
